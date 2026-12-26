@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="number" id="a" placeholder="First Number">
+<input type="number" id="b" placeholder="Second Number">
+
+<input type="text" id="res" placeholder="Result" readonly>
+<input type="text" id="op" placeholder="Operation" readonly>
+
+<br><br>
+
+<button onclick="calc('+')">Add</button>
+<button onclick="calc('-')">Sub</button>
+<button onclick="calc('*')">Mul</button>
+<button onclick="calc('/')">Div</button>
+
+<button onclick="submitData()">Submit</button>
+<button onclick="resetData()">Reset</button>
+
+<script>
+function calc(op){
+  let a = +document.getElementById("a").value;
+  let b = +document.getElementById("b").value;
+  let r;
+
+  if(op=='+') r=a+b;
+  else if(op=='-') r=a-b;
+  else if(op=='*') r=a*b;
+  else r=a/b;
+
+  document.getElementById("res").value = r;
+  document.getElementById("op").value = op;
+}
+
+function submitData(){
+  alert("Submitted");
+}
+
+function resetData(){
+  document.getElementById("a").value="";
+  document.getElementById("b").value="";
+  document.getElementById("res").value="";
+  document.getElementById("op").value="";
+}
+</script>
+
+</body>
+</html>

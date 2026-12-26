@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title> Music Player</title>
+  <link rel="stylesheet" href="st.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2> MyPlayer</h2>
+    <input type="text" id="search" placeholder="Search songs...">
+  </div>
+
+  <div class="main">
+    <h1>Music Library</h1>
+
+    <div class="song-list" id="songList"></div>
+
+    <div class="player">
+      <div class="now-playing">
+        <img id="cover" src="" width="80">
+        <div>
+          <p id="title">Title</p>
+          <p id="artist">Artist</p>
+        </div>
+      </div>
+
+      <input type="range" id="progress" value="0">
+
+      <div>
+        <button id="play">▶</button>
+        <button id="pause">⏸</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="sc.js"></script>
+</body>
+</html>
